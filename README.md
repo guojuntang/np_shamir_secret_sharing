@@ -61,4 +61,4 @@ recovered = reconstruct(shares[:3], prime=P31)
 | `fixpoint_decode(y, scale=2**16, prime=P)` | Decode field elements back to floats |
 | `share_add(s1, s2, prime=P)` | Add two shares; result reconstructable from `k` shares |
 | `share_mul(s1, s2, prime=P)` | Multiply two shares; result reconstructable from `2k-1` shares |
-# np_shamir_secret_sharing
+
